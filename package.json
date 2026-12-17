@@ -1,0 +1,9 @@
+{
+  "name": "chirag-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Responsive personal portfolio website",
+  "scripts": {
+    "start": "npx --yes serve -l 5500"
+  }
+}

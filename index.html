@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Chirag | Portfolio Website</title>
+    <title>Chirag Singh | Software Developer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -19,7 +19,7 @@
   <body>
     <header class="header">
       <a href="#home" class="logo" id="site-logo">
-        Chirag <span>Portfolio</span>
+        Chirag <span class="gradient-text">Singh</span>
       </a>
 
       <i class="bx bx-menu" id="menu-icon" aria-label="Toggle navigation"></i>
@@ -27,7 +27,7 @@
       <nav class="navbar">
         <a href="#home" class="active">Home</a>
         <a href="#about">About</a>
-        <a href="#services">Services</a>
+        <a href="#services">Expertise</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -37,173 +37,173 @@
 
     <section class="home" id="home">
       <div class="home-content">
-        <h1>Hi, It's <span id="hero-name">Chirag</span></h1>
-        <h3>I'm a <span id="hero-role">Web Developer</span></h3>
+        <div class="status-pill">
+          <i class="bx bxs-circle pulse-dot"></i>
+          <span id="availability-badge">Software Developer @ Zeonix Global Pvt. Ltd. • Chandigarh</span>
+        </div>
+
+        <h1>Hi, It's <span id="hero-name" class="gradient-text">Chirag Singh</span></h1>
+        <h3>
+          I'm a
+          <span id="hero-role" class="gradient-text role-rotator">Software Developer</span>
+        </h3>
         <p id="hero-bio">
-          Passionate developer crafting responsive, modern, and user-focused web
-          experiences. Focused on clean code, interactive UI design, and scalable
-          frontend &amp; full-stack solutions.
+          B.Tech IT graduate (CGPA 8.13/10) engineering enterprise web
+          platforms, GraphQL &amp; REST microservices, PostgreSQL architectures,
+          Electron.js desktop tools, and Selenium automation systems that cut
+          manual processing time by up to 40%.
         </p>
 
+        <div class="hero-metrics" id="hero-metrics"></div>
+
         <div class="social-icons" id="hero-socials">
-          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub" data-social="github">
+          <a href="https://github.com/Chirag" target="_blank" rel="noopener noreferrer" aria-label="GitHub" data-social="github">
             <i class="bx bxl-github"></i>
           </a>
-          <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" data-social="linkedin">
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" data-social="linkedin">
             <i class="bx bxl-linkedin-square"></i>
           </a>
-          <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" data-social="instagram">
-            <i class="bx bxl-instagram-alt"></i>
+          <a href="mailto:Chiragsingh3102@gmail.com" aria-label="Email" data-social="email">
+            <i class="bx bx-envelope"></i>
           </a>
-          <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="Twitter" data-social="twitter">
-            <i class="bx bxl-twitter"></i>
+          <a href="tel:+918789935189" aria-label="Phone" data-social="phone">
+            <i class="bx bx-phone"></i>
           </a>
         </div>
 
         <div class="btn-group">
-          <a href="#contact" class="btn" id="hire-btn">Hire</a>
-          <a href="#contact" class="btn" id="contact-btn">Contact</a>
+          <a href="#contact" class="btn" id="hire-btn">Hire Me</a>
+          <a href="#projects" class="btn" id="contact-btn">View Projects</a>
         </div>
       </div>
 
       <div class="home-img">
-        <img src="image.jpg" alt="Profile Photo" id="hero-img" />
+        <div class="portrait-orbit">
+          <img src="image.jpg" alt="Chirag Singh" id="hero-img" />
+          <div class="orbit-chip orbit-chip-top">
+            <i class="bx bxl-angular"></i> Angular &amp; TS
+          </div>
+          <div class="orbit-chip orbit-chip-bottom">
+            <i class="bx bxl-nodejs"></i> Node &amp; GraphQL
+          </div>
+          <div class="orbit-chip orbit-chip-right">
+            <i class="bx bx-data"></i> PostgreSQL
+          </div>
+        </div>
       </div>
     </section>
 
     <section class="about" id="about">
-      <div class="about-img">
-        <img src="image.jpg" alt="About Photo" id="about-img" />
+      <div class="about-top">
+        <div class="about-img">
+          <img src="image.jpg" alt="Chirag Singh" id="about-img" />
+        </div>
+
+        <div class="about-content">
+          <h2>About <span class="gradient-text">Me</span></h2>
+          <p id="about-bio">
+            I am a Software Developer at Zeonix Global Pvt. Ltd., Chandigarh
+            (Dec 2024 – Present) with a B.Tech in Information Technology from
+            Kurukshetra University (2020–2024, CGPA: 8.13 / 10). I build
+            production software across the full stack—from reactive Angular
+            &amp; TypeScript UIs and Electron.js Windows apps to
+            GraphQL/Node.js APIs and tuned PostgreSQL schemas.
+          </p>
+          <p id="about-extra-bio" class="about-extra hidden">
+            Across enterprise platforms like ZEO CRM, ZEO Verify, and
+            cross-platform Selenium Automation Bots, I have reduced network
+            overhead by 20%, improved query performance by 15%, boosted user
+            engagement by 25% via Firebase &amp; Metabase, integrated
+            DigiLocker verification, and delivered AI-powered document
+            authenticity &amp; proctored interview systems.
+          </p>
+          <div class="about-actions">
+            <button type="button" class="btn" id="read-more-btn">Read More</button>
+            <a href="#projects" class="btn btn-outline">Explore Systems</a>
+          </div>
+        </div>
       </div>
 
-      <div class="about-content">
-        <h2>About <span>Me</span></h2>
-        <p id="about-bio">
-          I am a creative and detail-oriented Web Developer with a strong
-          foundation in HTML, CSS, JavaScript, and modern UI/UX principles. I
-          enjoy turning complex ideas into fast, accessible, and visually
-          engaging websites.
-        </p>
-        <p id="about-extra-bio" class="about-extra hidden">
-          Beyond writing clean code, I continuously explore new web
-          technologies, design systems, and performance optimization techniques
-          to deliver digital products that stand out.
-        </p>
-        <button type="button" class="btn" id="read-more-btn">Read More</button>
+      <div class="resume-grid">
+        <div class="resume-card reveal">
+          <h3><i class="bx bx-code-alt"></i> Technical Skills</h3>
+          <div class="skills-group">
+            <h4>Languages</h4>
+            <div class="skill-tags" id="skills-languages"></div>
+          </div>
+          <div class="skills-group">
+            <h4>Frontend &amp; Desktop</h4>
+            <div class="skill-tags" id="skills-frontend"></div>
+          </div>
+          <div class="skills-group">
+            <h4>Backend, APIs &amp; Security</h4>
+            <div class="skill-tags" id="skills-backend"></div>
+          </div>
+          <div class="skills-group">
+            <h4>Databases, BI &amp; Automation</h4>
+            <div class="skill-tags" id="skills-data"></div>
+          </div>
+        </div>
+
+        <div class="resume-card reveal">
+          <h3><i class="bx bx-briefcase"></i> Experience &amp; Education</h3>
+          <div id="experience-list" class="timeline-list"></div>
+          <div id="education-list" class="timeline-list"></div>
+        </div>
+
+        <div class="resume-card resume-card-wide reveal">
+          <h3><i class="bx bx-award"></i> Certifications &amp; Achievements</h3>
+          <div id="awards-list" class="awards-grid"></div>
+        </div>
       </div>
     </section>
 
     <section class="services" id="services">
-      <h2 class="heading">Services</h2>
+      <h2 class="heading">Core <span class="gradient-text">Expertise</span></h2>
+      <p class="section-subtitle">
+        Production-tested engineering capabilities across full-stack web apps,
+        scalable APIs, desktop tooling, and intelligent automation.
+      </p>
 
-      <div class="services-container" id="services-container">
-        <div class="service-box">
-          <div class="service-info">
-            <i class="bx bxl-figma"></i>
-            <h4>UI / UX Design</h4>
-            <p>
-              Designing intuitive, visually cohesive interfaces and user flows
-              that balance modern aesthetics with effortless usability across
-              every screen size.
-            </p>
-          </div>
-        </div>
-
-        <div class="service-box">
-          <div class="service-info">
-            <i class="bx bx-code"></i>
-            <h4>Frontend Development</h4>
-            <p>
-              Building responsive, high-performance websites using semantic
-              HTML, modern CSS, and interactive JavaScript with pixel-accurate
-              attention to detail.
-            </p>
-          </div>
-        </div>
-
-        <div class="service-box">
-          <div class="service-info">
-            <i class="bx bx-code-curly"></i>
-            <h4>Backend Development</h4>
-            <p>
-              Developing reliable APIs, server-side logic, and database
-              integrations that power secure, scalable, and maintainable web
-              applications.
-            </p>
-          </div>
-        </div>
-      </div>
+      <div class="services-container" id="services-container"></div>
     </section>
 
     <section class="projects" id="projects">
-      <h2 class="heading">Projects</h2>
+      <h2 class="heading">Featured <span class="gradient-text">Projects</span></h2>
+      <p class="section-subtitle">
+        Enterprise modules and automation systems engineered at Zeonix Global Pvt. Ltd.
+      </p>
 
-      <div class="projects-box" id="projects-container">
-        <div class="project-card">
-          <img src="project1.png" alt="Project 1" />
-          <h3>Project 1</h3>
-          <p>
-            MindAI Landing Page — A futuristic dark-mode AI product interface
-            featuring custom illustrations, bold typography, and interactive CTAs.
-          </p>
-          <a href="#" class="btn project-btn">Review Project</a>
-        </div>
-
-        <div class="project-card">
-          <img src="project2.png" alt="Project 2" />
-          <h3>Project 2</h3>
-          <p>
-            Eyebro Eyewear Store — A modern e-commerce storefront layout
-            showcasing product cards, customer stories, and an interactive frame
-            finder.
-          </p>
-          <a href="#" class="btn project-btn">Review Project</a>
-        </div>
-
-        <div class="project-card">
-          <img src="project3.png" alt="Project 3" />
-          <h3>Project 3</h3>
-          <p>
-            Crypt Trading Platform — A sleek dark-themed cryptocurrency trading
-            landing page with glowing 3D visuals and high-contrast action buttons.
-          </p>
-          <a href="#" class="btn project-btn">Review Project</a>
-        </div>
-
-        <div class="project-card">
-          <img src="project4.png" alt="Project 4" />
-          <h3>Project 4</h3>
-          <p>
-            Network Fintech Hub — A bold fintech and Web3 dashboard concept
-            combining crisp metrics, radial gradients, and modular card layouts.
-          </p>
-          <a href="#" class="btn project-btn">Review Project</a>
-        </div>
-
-        <div class="project-card">
-          <img src="project5.png" alt="Project 5" />
-          <h3>Project 5</h3>
-          <p>
-            Marke Agency Website — A clean editorial marketing agency homepage
-            with warm mesh gradients, pill navigation, and expressive typography.
-          </p>
-          <a href="#" class="btn project-btn">Review Project</a>
-        </div>
-
-        <div class="project-card">
-          <img src="project6.png" alt="Project 6" />
-          <h3>Project 6</h3>
-          <p>
-            Playground Z15 Studio — An avant-garde creative studio showcase built
-            with Swiss-inspired grid composition and oversized display numerals.
-          </p>
-          <a href="#" class="btn project-btn">Review Project</a>
-        </div>
+      <div class="project-filters" id="project-filters" role="tablist" aria-label="Filter projects">
+        <button type="button" class="filter-btn active" data-filter="all">All Systems</button>
+        <button type="button" class="filter-btn" data-filter="fullstack">Full-Stack &amp; CRM</button>
+        <button type="button" class="filter-btn" data-filter="automation">Automation &amp; Desktop</button>
+        <button type="button" class="filter-btn" data-filter="ai">AI &amp; Verification</button>
       </div>
+
+      <div class="projects-box" id="projects-container"></div>
     </section>
 
     <section class="contact" id="contact">
-      <h2 class="heading">Contact <span>Me</span></h2>
+      <h2 class="heading">Contact <span class="gradient-text">Me</span></h2>
+      <p class="section-subtitle">
+        Open to software engineering roles, full-stack collaborations, and automation architecture discussions.
+      </p>
+
+      <div class="contact-direct">
+        <a href="mailto:Chiragsingh3102@gmail.com" id="direct-email">
+          <i class="bx bx-envelope"></i> Chiragsingh3102@gmail.com
+        </a>
+        <button type="button" class="copy-email-btn" id="copy-email-btn" aria-label="Copy email address">
+          <i class="bx bx-copy"></i> Copy Email
+        </button>
+        <a href="tel:+918789935189" id="direct-phone">
+          <i class="bx bx-phone"></i> +91-87899-35189
+        </a>
+        <span class="location-chip" id="direct-location">
+          <i class="bx bx-map"></i> Chandigarh / Ambala, India
+        </span>
+      </div>
 
       <form id="contact-form">
         <div class="input-group">
@@ -233,42 +233,48 @@
 
     <footer class="footer">
       <div class="social-icons" id="footer-socials">
-        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub" data-social="github">
+        <a href="https://github.com/Chirag" target="_blank" rel="noopener noreferrer" aria-label="GitHub" data-social="github">
           <i class="bx bxl-github"></i>
         </a>
-        <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" data-social="linkedin">
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" data-social="linkedin">
           <i class="bx bxl-linkedin-square"></i>
         </a>
-        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" data-social="instagram">
-          <i class="bx bxl-instagram-alt"></i>
+        <a href="mailto:Chiragsingh3102@gmail.com" aria-label="Email" data-social="email">
+          <i class="bx bx-envelope"></i>
         </a>
-        <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="Twitter" data-social="twitter">
-          <i class="bx bxl-twitter"></i>
+        <a href="tel:+918789935189" aria-label="Phone" data-social="phone">
+          <i class="bx bx-phone"></i>
         </a>
       </div>
 
       <ul class="list">
-        <li><a href="#home">FAQ</a></li>
-        <li><a href="#services">Services</a></li>
+        <li><a href="#home">Home</a></li>
         <li><a href="#about">About Me</a></li>
+        <li><a href="#services">Expertise</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
 
       <p class="copyright" id="copyright-text">
-        &copy; Chirag | All Rights Reserved
+        &copy; Chirag Singh | All Rights Reserved
       </p>
     </footer>
 
-    <!-- Project Preview Modal -->
+    <!-- Project Case Study Modal -->
     <div class="project-modal" id="project-modal" aria-hidden="true">
       <div class="project-modal-content">
         <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">
           <i class="bx bx-x"></i>
         </button>
-        <img src="" alt="" id="modal-img" />
+        <div id="modal-preview" class="modal-preview"></div>
+        <div class="modal-meta">
+          <span class="modal-category" id="modal-category"></span>
+          <span class="modal-metric" id="modal-metric"></span>
+        </div>
         <h3 id="modal-title"></h3>
         <p id="modal-desc"></p>
+        <div id="modal-stack" class="modal-stack"></div>
+        <ul id="modal-highlights" class="modal-highlights"></ul>
         <a href="#" target="_blank" rel="noopener noreferrer" class="btn" id="modal-link">
           Visit Project
         </a>

@@ -576,7 +576,7 @@ function setupCopyEmail() {
     const email =
       typeof PORTFOLIO_DETAILS !== "undefined" && PORTFOLIO_DETAILS.contactEmail
         ? PORTFOLIO_DETAILS.contactEmail
-        : "Chiragsingh3102@gmail.com";
+        : "chiragsingh3102@gmail.com";
 
     try {
       await navigator.clipboard.writeText(email);

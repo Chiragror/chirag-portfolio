@@ -35,9 +35,9 @@ const PORTFOLIO_DETAILS = {
 
   // Social & Direct Contact Links
   socials: {
-    github: "https://github.com/Chirag",
-    linkedin: "https://www.linkedin.com/",
-    email: "mailto:Chiragsingh3102@gmail.com",
+    github: "https://github.com/Chiragror",
+    linkedin: "https://www.linkedin.com/in/chiragsingh31/",
+    email: "mailto:chiragsingh3102@gmail.com",
     phone: "tel:+918789935189"
   },
 
@@ -250,8 +250,8 @@ const PORTFOLIO_DETAILS = {
   ],
 
   // Contact & Footer
-  contactEmail: "Chiragsingh3102@gmail.com",
-  contactPhone: "+91-87899-35189",
+  contactEmail: "chiragsingh3102@gmail.com",
+  contactPhone: "+91-8789935189",
   location: "Chandigarh / Ambala, India",
   copyrightName: "Chirag Singh"
 };
